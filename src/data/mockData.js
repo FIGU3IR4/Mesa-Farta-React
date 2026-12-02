@@ -213,7 +213,7 @@ export const cestasprontas = [
   {
     id: 8,
     nome: "Cesta Mesa Farta (65 Unidades 4kg)",
-    preco: 225.00,
+    preco: 230.00,
     imagem: cb225,
     quantitens: 65,
     itens: [
